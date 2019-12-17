@@ -1,6 +1,10 @@
 Welcome to the WoWClassicGuildManagementRaidPlanner wiki!
 
+Below are some prototype images of potential pages for raid planning:
+
+Login Screen 
 ![index.html](https://i.imgur.com/tQD1uXR.png)
+
 ![](https://i.imgur.com/hTzxGKm.png)
 ![](https://i.imgur.com/8esxAF2.png)
 https://i.imgur.com/EnSkGZw.png
