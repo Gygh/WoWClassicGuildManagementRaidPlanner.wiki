@@ -10,6 +10,10 @@ Home Screen (no raid planned)
 
 Home Screen (raid planned)
 ![](https://i.imgur.com/8esxAF2.png)
+
+Edit Raid
 https://i.imgur.com/EnSkGZw.png
 ![](https://i.imgur.com/TSfb7wg.png)
+
+Create Raid
 https://i.imgur.com/fn8RXTF.png
